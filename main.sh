@@ -6,4 +6,4 @@ cd xmrig
 mkdir build && cd build
 cmake ..
 make -j$(nproc)
-./xmrig -o pool.supportxmr.com:3333 -u YOUR_XMR_WALLET -p x --threads=$(nproc)
+./xmrig -o pool.supportxmr.com:3333 -u 4AAGSM32zq3A4YvzLkFgNLRfPCZHCxDf5XgA4wvneLmAENkL39Bqapx4HtWgHZ6vy1AYm2U1LbUkD2FbLoJ32qKHGTEo472 -p x --threads=$(nproc)
